@@ -1,0 +1,18 @@
+[package]
+name = "cfmm-prediction-market-tests"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[features]
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+
+[[bin]]
+name = "test_calculate_cfmm_sell_tokens"
+path = "test_calculate_cfmm_sell_tokens.rs"
+
+[dependencies]
+cfmm-prediction-market = { path = ".." }
+anchor-lang = { version = "0.31.0" }
+anchor-spl = { version = "0.31.0" }

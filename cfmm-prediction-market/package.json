@@ -1,0 +1,40 @@
+{
+  "name": "cfmm-prediction-market",
+  "version": "1.0.0",
+  "description": "CLI Scripts for CFMM Prediction Market",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "create-pool": "node create-pool-es.js",
+    "buy-shares": "node buy-shares-es.js",
+    "sell-shares": "node sell-shares-es.js",
+    "update-global-fees": "node tests/update-global-fees.js",
+    "initialize": "node tests/initialize.js",
+    "initialize-global-fees": "node tests/initialize-global-fees.js",
+    "build": "bash scripts/build.sh",
+    "build:mainnet": "bash scripts/build.sh",
+    "build:testnet": "bash scripts/build.sh",
+    "build:devnet": "bash scripts/build.sh",
+    "verify": "bash scripts/verify-build.sh",
+    "verify:mainnet": "bash scripts/verify-build.sh mainnet",
+    "verify:testnet": "bash scripts/verify-build.sh testnet",
+    "verify:devnet": "bash scripts/verify-build.sh devnet"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.31.0",
+    "@solana/spl-token": "^0.3.11",
+    "@solana/web3.js": "^1.87.0",
+    "bn.js": "^5.2.1",
+    "buffer-layout": "^1.2.2",
+    "dotenv": "^16.3.1",
+    "js-base64": "^3.7.7",
+    "typescript": "^5.8.3"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/chai": "^5.2.1",
+    "@types/mocha": "^10.0.10"
+  }
+}

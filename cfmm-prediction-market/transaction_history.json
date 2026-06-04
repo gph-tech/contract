@@ -1,0 +1,741 @@
+[
+  {
+    "type": "initialize",
+    "txid": "4eahkQP2854ZV1i8JzyHevKeDA7SAtirQTmQNuZ3CzhxZua9rEER7cJMNeyG4zQfRegYDsDmzLSu57AfdBVSBZsM",
+    "timestamp": "2025-04-03T09:46:59.470Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "3ZWNo8vUuQhSNRccBPLZhjBek7TqDEEUsjR47jUWbVv9oQkXiptMJGz37e75NLHoKwPQ9YBgTELiT4iRKyfo8UVn",
+    "timestamp": "2025-04-03T09:51:49.726Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "4LWVJQR3xSsfoU6ky3KV5eVQ1LeBFCk4LTyiPJiX1aW4imPZRkw2p8X6Fk465hpjbTKbTtCwaAXekbFu8hLqVFL7",
+    "timestamp": "2025-04-03T09:52:58.143Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "ErWLwnL4QdYABGgBG93ZUiXeVsiYyr3Q3av9gRTUgGnn9vJaLiTFhSm6jBB2MZcZPLHKxbPMBd3tWSitFZEL9Ph",
+    "timestamp": "2025-04-03T09:57:08.729Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "5j7R8RXBAdu6c4RaD7Ui4ahMMSiLarMo5CbiE8qA7M5ji5iABH9iJPsDUo8rPBr3628NnadMzpjWUD7TDpHvpKJz",
+    "tokenMint": "6bXoYH4Qwr8QB4LUcDoUbXgxDNcrSnk6xAT7MWDBS7V7",
+    "predictionPool": "B63DYmxoTZAMf2cBH4TQ1DSmtqCQZYZaBs1pNmtem2rb",
+    "poolTokenAccount": "D8eJbQZ41rwenreXGNhhwyr1AokGPmuveawis8CUtccK",
+    "userPosition": "CXomcSBYaKKqdSyb1KE9Zt5pazrgEMRustZfnduGQP7Z",
+    "timestamp": "2025-04-03T09:57:11.969Z"
+  },
+  {
+    "type": "buy_shares",
+    "txid": "4RAScEtMMCQ38wFgd49wnhH8iGiu1WhMD6vjEE87m6yxzBux14ZwKXgiNrZaV3TqGsTyQtThQiFvwjLFX5u8MuRs",
+    "outcomeIndex": 0,
+    "amount": "100",
+    "minSharesOut": "90",
+    "timestamp": "2025-04-03T10:10:14.351Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "2xe5m1v6QiXgUzgcpAKsChBdnX2zxoXN6iK2ghLr3EYrAVD92VxENEeN1imtAAK5Vce921hhx4u7HUdZ72XSMEsh",
+    "timestamp": "2025-04-07T10:37:42.661Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "vN4RRXGSPkGTwaLjbz6V8zUgEcWQTMEizxVZWDJNfffMtK7AcjiBDPfhsXaoLp8fwe2WhVenuMuTAMTwe1v4wnw",
+    "timestamp": "2025-04-07T10:38:44.869Z"
+  },
+  {
+    "type": "resolve_pool",
+    "txid": "42tA3CQ1SzXWsixEwPVYPWPxmDGVuyxBrvyH6rW734LUFkWAAtDz7gdgK8MDmeXuRBnSp6axjWwPTs4vfubiHdxr",
+    "winningOutcome": 0,
+    "timestamp": "2025-04-07T10:40:53.896Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "31nVsJPEevy9YeuX86p9ueCSGHyJpTPPeffHSgUK7jCpVcehX7Ktaj3TVsM6XRsY6XBY6uaEZGLEcFzTFZoPN4KZ",
+    "timestamp": "2025-04-07T10:41:30.262Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "4dqtHuzBQv5t4yfHXwLpSPuwwuH9MBmhEqFUPybrZNhNztNoLM9z2h76x3a9TSeBFRD3xp91rgrFNGAYaUiGBRQL",
+    "timestamp": "2025-04-08T06:30:16.353Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "2mRS1VMvGb29DwMtz4WJCz8NQNBBv3A7JiCQZgEEogc8fpkVa93MUpGPDARmgFEJtdHkwQ4hc8yFQ9N7sDg85K5g",
+    "timestamp": "2025-04-08T09:57:28.140Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "NM7t7V7zzgpxihU9tvcNkzVx3t4zw5HNGAMM8K8m6FnZtmjxAZuRFawbSZRZyV9PVmXru5fg5WGvNfifshZK7yv",
+    "tokenMint": "BdND2TDDic5MXwR21wZNiuMNhBWsZQmvWyhh6m3HbAyj",
+    "predictionPool": "FA3dAvYvoSmN7F4smrXnGMn2xDXzuDDa52ZvD8e5NNdV",
+    "poolTokenAccount": "ACiCPv5baD6xGp2MoRJgnuhQQMxTnEkD8R6VF6vdZjgp",
+    "userPosition": "DmoXRoM9z5h6h4T6zDiAc6RRjf8qm1MbF6XtwvEcbjEy",
+    "outcomeNames": [
+      "Yes",
+      "No"
+    ],
+    "feePercentage": "100",
+    "deadline": "1746699397",
+    "initialLiquidity": "1000000",
+    "oracleAddress": "GF2XUrk8sPrM1ECqZ3vf2Uo9eh8mSDRaS2z5dfvXDvom",
+    "timestamp": "2025-04-08T10:17:00.219Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "3GAvonYemDqqq6exDhLCpaxm9yXb89bY8fLcW67jeFGy1A7aYVcNQVdSWhCH7YA7UHPCHDUeRf6veqX4j3GEL2dM",
+    "timestamp": "2025-04-08T14:46:11.380Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "64ViyknkSrDYt5b8Ns3P9qZzUnpws2AnnmYEFWd4JdDz38crFu1PcH266kfEZ7SuJ8fnrGtmvoSzHwiAULLjWDPP",
+    "tokenMint": "HpLWmrwLd3NFYY7KCtDiJHQs1G5hMYtRXSFxFeJG7joX",
+    "predictionPool": "A1b6BTEBu6aBrvitjoDr444AVu1P77VoAWYiTNiAi6aX",
+    "poolTokenAccount": "GS1KtF658Z8a3r65VP6EtkJkkcY8XD9wPNrdnXM6Y6kv",
+    "userPosition": "rm9kVoysmP2D7Kx71X3jptcALyr6hEttDgxzUnxGheX",
+    "outcomeNames": [
+      "Yes",
+      "No"
+    ],
+    "feePercentage": "100",
+    "deadline": "1746715585",
+    "initialLiquidity": "1000000",
+    "oracleAddress": "GF2XUrk8sPrM1ECqZ3vf2Uo9eh8mSDRaS2z5dfvXDvom",
+    "timestamp": "2025-04-08T14:46:48.588Z"
+  },
+  {
+    "type": "buy_shares",
+    "txid": "466hmLQVvxJvsJwxRh8cgBpLHXmRe9phPT5Kzc5W8Lt9gCzWrhf8Uhf7LduYMLRkAFZVt4AtRBHME4iTr4ADMoX2",
+    "outcomeIndex": 0,
+    "amount": "1000",
+    "minSharesOut": "0",
+    "timestamp": "2025-04-08T14:55:08.336Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "5i42pUiM5AdrQzwJf6sd4dajz14mUwFt47oj47QYv74AwApfjiyxuQKagGTioWJhq9kPnpieMJb66hqFcG55hpPo",
+    "timestamp": "2025-04-08T16:50:54.659Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "5hgRjNXuQQc2BA8UXsupodM8Ht4SjM8rKktQ2xb98kr416XFuPuvGoUFENd8msb5rTY2muu2pmedE8kp4AatbUw",
+    "tokenMint": "2Umyj8cdCEymNrsnd76CYsW6iB1ivjLkS8NtaQfta6RU",
+    "predictionPool": "FLvoQkRLQYyTgmp5bmqpcBWVYZ72ZyFaHDu23FkVGJoj",
+    "poolTokenAccount": "EB7AMRYZQBgMk4C8vfV7GCj1Wxh6BdGC6sf1f9RtLkCB",
+    "userPosition": "EdW3Gvzmhrn4MBtvDGGxWNi49nt6dvbB4ABML7Q8EdzL",
+    "outcomeNames": [
+      "Yes",
+      "No"
+    ],
+    "feePercentage": "100",
+    "deadline": "1746723064",
+    "initialLiquidity": "1000000",
+    "oracleAddress": "GF2XUrk8sPrM1ECqZ3vf2Uo9eh8mSDRaS2z5dfvXDvom",
+    "timestamp": "2025-04-08T16:51:28.799Z"
+  },
+  {
+    "type": "buy_shares",
+    "txid": "BVu8i5wFXc7UaqUsKwpthsBLWzjHiMfAFVBcpBnoi4R5AKUQu329x5ytDPowG6YSAW8iJVvR3o556fsTLYTeg5M",
+    "outcomeIndex": 0,
+    "amount": "1000",
+    "minSharesOut": "0",
+    "timestamp": "2025-04-08T16:51:38.863Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "hUKcmkwNB2wugbeBYzTmTgMKoYqKrWdfiTLcJH28qUNdJZwzdTKvTcCiwhJG8hbXhsZNiu9tXQaVjZL63yn2rAd",
+    "tokenMint": "GPvj2GYE1ZoeVxMMq2gedKt3cqjZsswAfjJWoWaDniqH",
+    "predictionPool": "6GqjbAwQ5GkD4JhKQTnrTF5JmH2f6pA8AUcKManWdEMJ",
+    "poolTokenAccount": "5M4Pj8K4kPYdnPfVazoA9YemcCPSVa6wpBVLMkpGpMUK",
+    "userPosition": "48vCrvsp4gyVoHZWSnXqBDBJCBy3Zq6SsQiyJfsjsBhM",
+    "outcomeNames": [
+      "Yes",
+      "No"
+    ],
+    "feePercentage": "100",
+    "deadline": "1746723384",
+    "initialLiquidity": "1000000",
+    "oracleAddress": "GF2XUrk8sPrM1ECqZ3vf2Uo9eh8mSDRaS2z5dfvXDvom",
+    "timestamp": "2025-04-08T16:56:47.009Z"
+  },
+  {
+    "type": "buy_shares",
+    "txid": "2pef2tpRR37RY746t2EzYt8LcJFLXGwGPp13mC3bAXSNQ38bU8URak9myFbraUCf7XgrTRoay2KbnC3E2VfnyVhz",
+    "outcomeIndex": 0,
+    "amount": "1000",
+    "minSharesOut": "0",
+    "timestamp": "2025-04-08T16:57:22.942Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "8jhyJJhL1ESR7W9RZtQABniubT8XCDngR2urGyg3rhaNWcEifaDhdWPVx9rJMxaYwZmaoWMB7utcusGqjrumeaW",
+    "timestamp": "2025-04-08T18:00:28.508Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "vUk8mDVfT2oPcNvNzap13xvGEkVe2CuUbBDj5N15RJxT6bLdCJLgYSWevp2zRbBeh2vzCwFiUKLc9aPbY22sBVG",
+    "tokenMint": "9zZCBY9hehQBYovZDGTuRPVj8kxwrCJ9PRj447RAkWh1",
+    "predictionPool": "4EyPcfqNPvEHVGFcuAhcxdSGzRLScjWyDERNdQHdtvCw",
+    "poolTokenAccount": "AGp3oHt3cXiZiJ8PCc1PnLPFknJEkuBFZM2Wsr2GnYEB",
+    "userPosition": "F3xXG2FuCeGFEYgZj5DpRNH6dqacBcb9fiSEhoZiDsX4",
+    "outcomeNames": [
+      "Yes",
+      "No"
+    ],
+    "feePercentage": "100",
+    "deadline": "1746727242",
+    "initialLiquidity": "1000000",
+    "oracleAddress": "GF2XUrk8sPrM1ECqZ3vf2Uo9eh8mSDRaS2z5dfvXDvom",
+    "timestamp": "2025-04-08T18:01:04.864Z"
+  },
+  {
+    "type": "buy_shares",
+    "txid": "2V1ajeW4J7ZbHZP4v3tjpB5CLbknbQxY9Ruc6nQxcJNCw1DhH1iuua5JWsgeFp5i4mvMfW7caX3NuFBZDuQvbSj1",
+    "outcomeIndex": 0,
+    "amount": "1000",
+    "minSharesOut": "0",
+    "timestamp": "2025-04-08T18:01:18.238Z"
+  },
+  {
+    "type": "sell_shares",
+    "txid": "5CPQh6ZxrcjNkVTkfAxC5eNE2f8hCZMjGDAVViW6Za2rWGbzndkgPahr8p7PAY7uc1TfJALjeqzdXnTcpsRzmqpo",
+    "outcomeIndex": 0,
+    "amount": "1000",
+    "minAmountOut": "0",
+    "timestamp": "2025-04-08T18:01:28.051Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "5xJqJ7JseK1tSN5QTckmcFfheKBc124CzYNms1wUPicadwd444pfaMj6hG2DnBCbAy5Dz3z59FbpsPZs2AM3NucX",
+    "timestamp": "2025-05-27T09:33:58.082Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "5iZNWHhSky8xxqA1XDoAcaVnZ6suR2s12C2d39NKaXcVcU8Hom9B6emZpBbNCYX23rpNCu2naBqPGWaKFTJsS7gv",
+    "timestamp": "2025-05-29T18:11:11.489Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "22fxcgC4jv5XJKs17n4hN5DnJRNf3WSLf3wsvyDeeoWiCdfcTo2iv9JQ6xwsDQJKuqDsb7bfs61Rjwu1gw36HQyF",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "7EyGHBgPZP3PrbMwTzEBdkcsssqXskGnXiRCw1fPBRRZ",
+    "poolTokenAccount": "5twD3GSvVDVYT5hhZNLLhsC2xSoRmqaedxsfC1mTyHrZ",
+    "userPosition": "FZE8oQJDTw98r89gYyRx62ziphBQKZBSCwHhvP5ZaxLL",
+    "outcomeNames": [
+      "Yes",
+      "No"
+    ],
+    "feePercentage": "1000",
+    "deadline": "1748838600",
+    "initialLiquidity": "1000000000",
+    "outcomeShares": [
+      "60",
+      "40"
+    ],
+    "oracleAddress": "9KRXg6gKgT9T1WruSMMCAT5pgYj2oZ8s369hqPDUWXG",
+    "timestamp": "2025-05-30T04:30:05.871Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "4DVGyUvoiEp42bks35LT3zfZ5qb2CcUYaajaua6ck2Q71nFNLYfR9KD8Y9AEziTyBJ6bu1pP9PukXwrwdGB3GP3C",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "7XTRmjp8smhX5TGuKrbMCm5QDDG5j8XeBRUCuBm6Zivi",
+    "poolTokenAccount": "Ev6czengJ9pH1HyeXBetRo6YzycU8VbTW1mREQE2SJaw",
+    "userPosition": "2TTGkDxzi8aLjG1qf2YmkNujA2XyUXzr3hfDzqTXvF9g",
+    "outcomeNames": [
+      "Yes",
+      "No"
+    ],
+    "feePercentage": "1000",
+    "deadline": "1748838741",
+    "initialLiquidity": "1000000000",
+    "outcomeShares": [
+      "60",
+      "40"
+    ],
+    "oracleAddress": "9KRXg6gKgT9T1WruSMMCAT5pgYj2oZ8s369hqPDUWXG",
+    "timestamp": "2025-05-30T04:32:25.839Z"
+  },
+  {
+    "type": "buy_shares",
+    "txid": "5sbCqVHyLaT1FDh1tC4Zv2dWQKGosB64vkuwr6LC9rWWQ6Vqnuv6HpFQiM2RNszuhR6s3ATgk9qc8khXmQZpWpAd",
+    "outcomeIndex": 0,
+    "amount": "10000000",
+    "minSharesOut": "0",
+    "timestamp": "2025-05-30T07:56:53.246Z"
+  },
+  {
+    "type": "sell_shares",
+    "txid": "5e2GMiqipHpiNRbpfyZmEmWk4LA3CMiWmYZwpyWVDVZZrsazQkw4CNWs1hVd6xvUUMAqp4QjgJ4oUjuWqBVePrZc",
+    "outcomeIndex": 0,
+    "amount": "500000",
+    "minAmountOut": "0",
+    "timestamp": "2025-05-30T08:03:53.819Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "2Xca3m27arYFpW8j6b1xpVaUoaNHBJyqYNJ1J4Q1CXvz9DvKUuTYUqRtySwGtUhFs1BK5dCSC3pnrxdDx7gP9PqF",
+    "timestamp": "2025-05-30T16:15:56.196Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "35Beh1a59BXwcSgm6YSgLyBN8xFuPrUQVMQJRggVLrn79CXiBAVxGXz9kBX1B8VgSaGTynBdudGGWvxWM2nnTLvT",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "5n7iftV9usRphgZuJv2ebUJj3roLmTLJ67P1onJaJ3Ez",
+    "poolTokenAccount": "BtdRJ4pEY8QfXXvwAdTTfZYhqeYnPkYFqfKp5bYsizYu",
+    "userPosition": "HVVkhJQvJYnbvA4oStabLcDkgzCajTdC6tEm11txsPLE",
+    "outcomeNames": [
+      "Yes",
+      "No"
+    ],
+    "buyFeePercentage": "1000",
+    "sellFeePercentage": "1000",
+    "claimFeePercentage": "1000",
+    "claimUnresolvedFeePercentage": "1000",
+    "deadline": "1752293211",
+    "initialLiquidity": "1000000000",
+    "outcomeShares": [
+      "60",
+      "40"
+    ],
+    "oracleAddress": "9KRXg6gKgT9T1WruSMMCAT5pgYj2oZ8s369hqPDUWXG",
+    "timestamp": "2025-07-09T04:06:56.989Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "KzC87fTKcEocuzn4e2NnayCrV2crxDfKCYXGk662KzHFmMvCrA64EymyjWxQJ6eaQ9EC3DpNXtCyT22x9NZRktF",
+    "timestamp": "2025-07-23T15:11:28.452Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "ihijMtrRvzMgLvx4s9rWADGkY4kW3ytEgneiTjyZw3SFmPxzgjwiGtUC76Aw1DJwLPvTpiSPmHU8pdr4nRU6Bnu",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "HUY2hCgGPyj4sFxmDLwNnmVM6BvGMjoaxViFtB3vFMZo",
+    "poolTokenAccount": "34N5NaTCbBLzybJzb84mKcn5x9uKF7ZjEMN2nPgs1hmr",
+    "userPosition": "5a9P3GiCExGNgaEyRvdoZFE2jSkEw9hpmG4qeXTeNkLD",
+    "outcomeNames": [
+      "Win",
+      "Lose",
+      "Draw"
+    ],
+    "buyFeePercentage": "1000",
+    "sellFeePercentage": "1000",
+    "claimFeePercentage": "1000",
+    "claimUnresolvedFeePercentage": "1000",
+    "deadline": "1754744108",
+    "initialLiquidity": "1000000000",
+    "outcomeShares": [
+      "30",
+      "30",
+      "40"
+    ],
+    "oracleAddress": "9KRXg6gKgT9T1WruSMMCAT5pgYj2oZ8s369hqPDUWXG",
+    "timestamp": "2025-08-06T12:55:13.699Z"
+  },
+  {
+    "type": "initialize",
+    "txid": "3RqdYQycgAcVbuBkXhV84Jih5YUvgkvxfvbcuPbroqXACQNAanG7Q4F8jKBkS4VbeZsDDzCG4SGUzTN8KMGvAgx1",
+    "timestamp": "2025-09-10T01:59:32.497Z"
+  },
+  {
+    "type": "initialize_global_fees",
+    "txid": "5K35ryMVV4m83MoQETKA9wCC9y6nyuJ38BWPAS81jF8VpLUrEB5QRKEEWoUcQipHuRQBEmwKzv4ornjbXD1Yaxhd",
+    "globalFeeConfig": "FcyefN8LLrVrrEmu8DmADGcQxRjRgYm9wviF8n1VSvyz",
+    "timestamp": "2025-09-10T02:25:09.751Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "JdZ3gSR6dFUMw8hJzgAyjYiUfa7dGacbR6KvjE4S61qzbSxBevzVbxoZYSBd12oFcYFQ7Fhr2Vbz3Fu1esajzgF",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "CmZ5rVDUMi1e7DwV6yodUjPoxq3phFHt22abxARV3XZL",
+    "poolTokenAccount": "BL3eJCaP5sFB8J8We1yWHPqKcn9LjnygjjEKnvYCiBUs",
+    "userPosition": "CUx61jhC2DUL9HyHKtUNKjq1vW9dyqiMty2Raj3yA7Fr",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1758122165",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-10T15:16:12.333Z"
+  },
+  {
+    "type": "update_global_fees",
+    "txid": "4ZvAc95Wk6x2VFBAw6Pyz7GzDZK4NX19H7dcVsjsSKg2yZGR3xVAwdUhMU7QPiDbWuu7VZEujoWDytnSDA6UE3ta",
+    "globalFeeConfig": "FcyefN8LLrVrrEmu8DmADGcQxRjRgYm9wviF8n1VSvyz",
+    "fees": {
+      "buyFee": 25,
+      "sellFee": 25,
+      "claimFee": 25,
+      "claimUnresolvedFee": 25
+    },
+    "timestamp": "2025-09-11T02:04:51.888Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "mBdSUSgBLCoPUNxuKMLdi4U61QXXuFhmAUy9GcA1ZTgBBdbZ4ehjfzmpjoWKBKLnobVBkVJRXSSawh8pv6WJiXR",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "HpoM4WGA47FpW9WS87h2dRsXQAtijbnnJFkpG5xqSPh7",
+    "poolTokenAccount": "FQLPrrkFNNbbqdDvuCPNFoDu6V4QkVeZ5PN9yVQ6XDMj",
+    "userPosition": "J6uAZtzR3dKLA5wrsDjjWArDxCaB1Re7tBwZq4F95Hj3",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1758167404",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T03:50:10.687Z"
+  },
+  {
+    "type": "update_global_fees",
+    "txid": "2xpa3NdZVd3GV3URv9yBoL5bdhCvgtRvrSQrUcj64gnug4RRrq5yzQTFGCvAbM7myo4RM61j4PiJ9Xjt3fJrpCJZ",
+    "globalFeeConfig": "FcyefN8LLrVrrEmu8DmADGcQxRjRgYm9wviF8n1VSvyz",
+    "fees": {
+      "buyFee": 200,
+      "sellFee": 200,
+      "claimFee": 200,
+      "claimUnresolvedFee": 200
+    },
+    "timestamp": "2025-09-11T03:56:23.743Z"
+  },
+  {
+    "type": "update_global_fees",
+    "txid": "5QrWttVsuv7TLcGV2ey58Luj4SkbHRf1bAXR9V6vV6nEyYMnwmSfQxd7rC1nrpVPTWVuZGKYpmqfxn8VC76Z1rTe",
+    "globalFeeConfig": "FcyefN8LLrVrrEmu8DmADGcQxRjRgYm9wviF8n1VSvyz",
+    "fees": {
+      "buyFee": 2000,
+      "sellFee": 2000,
+      "claimFee": 2000,
+      "claimUnresolvedFee": 2000
+    },
+    "timestamp": "2025-09-11T04:15:20.696Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "4oA8VVmNP9QHZTR1UpQk7SKw5jmdMqC8ap4wqHQDEEgZ5spZsShnnDq9tUXfc3txa4nemjyLD7N1TMYyeZrpjvTQ",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "4Z9sFc6ksMmpxM38jkWVFk8Tc1A7tJb18WsR5KmD7XHv",
+    "poolTokenAccount": "6vNkZHPihzcVLKvNiYvtNfmnr6qi88C9ANhsEhWVbjxp",
+    "userPosition": "66QXkiNDkk8oFKjtJ5jx3bnqu2RPEGJoHYD1KyC2tSZw",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1758171696",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T05:01:42.217Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "5V4X1cPrRfTejpqsNm8J56L8js3JCD3KwxsQWLkBKz4GK62TLvtkTdCo9j2X2YiXeR8QdmDzCSz5JU2waZakpqEr",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "Am2XRF3T118C68tgskyAiZfJjLn7qBFaeMMpUuH2UXbm",
+    "poolTokenAccount": "7TbwvKgiV9LnVNM3B5JqPoptKkYHnSNCrm7Y6PUmtQyL",
+    "userPosition": "81LsrNUcnqEdSYztSfdy54vtjurFxbRR2WD16TbUbEWy",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757569392",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T05:38:18.615Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "5zMEoRxaFfwG5tvyT5FQKpjp42JpwiiSe9TNUjGLYxEDah8Y1wgchuCwWvHG8KQK7sEn3s5fcS3LmsXEomj82Mnf",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "GRtnkVRqaF1Eih2MmAYnbpNRNPos3VXp9f6PdH4Lrwde",
+    "poolTokenAccount": "4nCQfx5XUV7bNwCG3HbDUmpvowPZQqXbHmuCYWetnSnZ",
+    "userPosition": "FP3EBica3AsnM7Ew5AVtq8aZnfAwF4weZJvB5DdFH2s4",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757571535",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T06:17:31.560Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "3PaA6p4gaSE15zbJBHXeBLe4MWCbPWHqEgsTPSviy3Anp8SMRiq4StRijCxei9XKmUf9QJziMq4EwFmggdoqgKYa",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "GYQMfzsuCVcrXGD7XHcbmPxCN8ZnFoiEVqiZJzB93T5M",
+    "poolTokenAccount": "GurYePNxMmbU2gdMKauTHxrq42NQReb21NsaL7xCMRVY",
+    "userPosition": "E4ktuAvXTpGMEbkKaEaPjjADzGGFSoNU6YbhmB1gbTEq",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757572468",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T06:32:54.785Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "3HJqweNawCyK2UU1DAcNZxLVgrzECzYfss5wFashxgg4AzQJ55j5uTZ6rk2VWQBcbT4ydHdH7Y5xxEZcXbykrqGB",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "7rHYDHqVkSLvUoxQ8wrzSx16QFhrGP1fnFXKZ37p7wbM",
+    "poolTokenAccount": "3JZ3c6nSxfnqXrWhwRAnQx1S6Z1V3D7SkWTAi41ovBMG",
+    "userPosition": "5kPCPUpGJdr5cXqtsDEe2FycmniDvvEz5x6XXXXYRuNL",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757574411",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T07:05:18.459Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "3GMksuui4xECaPBg58kiMpLLXBWkFh4HNNBktJ3GSa8LSuqHuFgUDJ3uyEXAWmCg8ugLTFGa1TJaLMStPpupHMCB",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "8qNeVY3m94adKq8num8bCB4aF1oVCNqQjqcLbSpWC3U4",
+    "poolTokenAccount": "2FS4FdxiQdijT2wmvRcwV549YhmQ5rrTFeVoSmTe3PDM",
+    "userPosition": "CqPENoG7Xo1YS5XFnC4Ceu7atqjDQsR8MC8ipupnD921",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757576048",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T07:32:34.175Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "4G59DLpB3Q6VhiYJ58AwnpBLsuzdvVwZ2baMHKM2CJGZcxapmmntYtpkjLceYmCuq9GUBuh1zTvEV4JHU1JCYYe",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "62P8p6WYjbspLa7VaoWBHSZuJK75LuX7CJDnUcVajz5d",
+    "poolTokenAccount": "GzF522V6Pj6LADr3tywxkVqoGSEnHNFQ7PbigqFUr5Am",
+    "userPosition": "4iQwoVbEKDbJN21RtQh1KvPot4FxXgtr2gzLZqqwvkKv",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757576947",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T07:47:33.336Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "5yLryxYtQPe4QXPNYvmxgTWtuPWgHyMk9CdqpfDrjc1mtirRjuH6s1zqHjaRXCRJLxw9mCDJEhUPuS9QzPdLTDoh",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "Gn44UnuXokxtVhyzz8fPbN1DMbWtNuWcV2zuU2jdU8gc",
+    "poolTokenAccount": "6M65jpUcGE59i3vRr1QzpUTncHEPddPzo3TFbarbtTKD",
+    "userPosition": "Djhfu2hBJEcLV7AZoG3HgLHArSTX7NxPPVmirPqNYhdi",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757578500",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T08:13:26.922Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "35jN5BC92rR466NxYmtLV7qRbnFcLMcjKSc2V5fmgAResY6rVaHtbxxdkpNzs6obTPrN2aXtnzQoJzKmjFsmmrHY",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "3ZGRBbEUvpHMrB1rzDBToq8PBkBYjJVcpv3V1KGsydQ4",
+    "poolTokenAccount": "2wJ4HTaqpMCxQBjzYdQrFVC9GWPrfRcEhKdPo11bvjq3",
+    "userPosition": "Fho28aqruKXMH8TA5N1ihCSSWq3kDvbCzNhUx4UwYjVx",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757579139",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T08:24:05.870Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "x35ULriuxPPEf8SAcjN11mLBk4hN2xnjpZxKgm1GheSKngbr13oxB7Hh5Wwi4EFBbK7EiYKh51Eem78MGsh73wG",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "AKF6696S6gz6umoNDnk4jBjLGHh3jBVJAQuuNXhcivu3",
+    "poolTokenAccount": "UtcKSv7yDEdRXcjsH5i2yzhhqrbFCf9KELh2gKk1qxA",
+    "userPosition": "GM18yAJMLwUNqfE3rqHw59iYEcjdY6fsJ5bgjL8kxdpX",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757580225",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T08:42:12.226Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "3iN7BmrwNQaXyxKyvd7EW5opiDXCK95wnQ24Do95CzRVFHxPBMJ3rkHvYELB9tEEXcFojfUAHo6RN4m9tSeYHShY",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "8mGJPZMhYFxnbBkieEYK26YPDhg5wJ977x9bucHJVVtS",
+    "poolTokenAccount": "96M3T5t6Efmoj7r3uWEKJjpdaKRUwcenTpYKgHRXaVWo",
+    "userPosition": "9C4s6Yne5JaEqzVF7Rn8rdNfvneipRxkJx87paSccTbG",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757581960",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T09:11:05.971Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "3L5aNYFHP9mk1Z8GjaTQBq9yLhmDnZxbKPFrzG4UgBDQT1UrQzhkjqqS4cM757mW3XsP5FUS5vydG5jZFqUYruB3",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "NAshdPL3fGFYRpYTC8F9Q4U1cNRhRQXES27q6cinqLu",
+    "poolTokenAccount": "A4jhKeffjfweoGfUuxs8JBPL8fPSGx3fhud7bMoxjARD",
+    "userPosition": "6sDxhkBHyLBWaP5cj2qm94cYF951ncAzp1NJoqeQtm9u",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757583314",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T09:33:41.418Z"
+  },
+  {
+    "type": "resolve_pool",
+    "txid": "2mCXUNHFAb3ezHzpcn369muxAN99L6WEoHvKiTxZjvK4MuQyvKHxvEt9wnYJ6pamm2v16P4fzG7G7kriRv81SeFT",
+    "winningOutcome": 0,
+    "timestamp": "2025-09-11T09:38:04.749Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "2cSTYrWAcdTBi8UL2a7c5umUmhqRfA3SbiA6Qdu2QGsar3ecLugu8fHVTwsTP5JaiUDbAaeG4ozahpra4TccEfGt",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "5aXmCTDoxhiDsMhHjoPaf91PyoHjvFymNqMvrmjMM7GU",
+    "poolTokenAccount": "D5D9EeLcdPpQ8ocj7B4dNuWXuKzc71mcAzfRnxGL35BV",
+    "userPosition": "89xZ9E4zKNW36PRFxerMfizuuN8unh3rykSnnptcj56D",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757583904",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T09:43:29.896Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "6VLegg9oDBSZNfBbcNMMzcNKy6kxk9rEB5GQA7akbZsKsMFaVZppN4c5bDrycpSyzNve6AKHDZSdsmGrErGmnGQ",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "W5jWeaUBxLJ8zDTmY9YKy2SBgJTLW6LdpUURSEJV1Lm",
+    "poolTokenAccount": "56T2Swu5VtMt1U1HBd6Wa2TDg42uiyCt6Kw3hrKhjtJ5",
+    "userPosition": "EtbDKWJhtV4jbhuQcTjAH4jvMzhBqZjtmKaFGo2wW8up",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757588065",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T10:52:52.022Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "3KK5R1Po6uKJv1AD4KwpQbzg162RwF8otmD2Xzp6E6tZHqNg3bLY1JorskWwm4HLUxgFnxAY4n42YSJpXwPAUSGF",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "ADg7LtriYeJ6kckoj5hiDEcVNz3ei8YxPJQWinUVF2vy",
+    "poolTokenAccount": "8bL8fHbJ7J68RQ7jK3yTikSGMYTbNc5wbmxmwErneSRE",
+    "userPosition": "B7HZ77wbKeEHFgBJEKAmC7pqB8Jori2DoxBBCn6Cmu6L",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757590012",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T10:56:58.724Z"
+  },
+  {
+    "type": "buy_shares",
+    "txid": "3iGknTtwjyr184JQ8o7RGScZ9X287ZY2QqPQ8d3i1gvMBrZTSyC3Ke5KDNNVZDRpAHTe5VwgZhKWfKDxpYW5y6zA",
+    "outcomeIndex": 0,
+    "amount": "10",
+    "minSharesOut": "0",
+    "timestamp": "2025-09-11T11:03:32.578Z"
+  },
+  {
+    "type": "buy_shares",
+    "txid": "2aEiPWsuekLP3FgibKM2F3QnSFwDHj62ZTdpveVrSaM1PWnaFtWQmsFeT3t4h3fF3KJwhAUgxT8zAMxDj4s1UN4r",
+    "outcomeIndex": 0,
+    "amount": "10",
+    "minSharesOut": "0",
+    "timestamp": "2025-09-11T11:06:50.717Z"
+  },
+  {
+    "type": "buy_shares",
+    "txid": "HVU4GMJ3HeAKT7zvustBzv9gLm574yuPfHoT3d6T7ZmQfb5SnsoHnBhqFrtcDAD2BDZ7ZNgKqUZumGmxhiNrpdo",
+    "outcomeIndex": 0,
+    "amount": "10",
+    "minSharesOut": "0",
+    "timestamp": "2025-09-11T11:07:15.919Z"
+  },
+  {
+    "type": "buy_shares",
+    "signature": "3DbsBhQhCs2m2fqYrnJByaBA74pUZdDFeBGvnhTZ9GUuCR5m9kthBExddp4monPfj7LfhSL2xpWSrW7b4894qbs2",
+    "predictionPool": "ADg7LtriYeJ6kckoj5hiDEcVNz3ei8YxPJQWinUVF2vy",
+    "outcomeIndex": 0,
+    "collateralAmount": 10,
+    "timestamp": "2025-09-11T11:08:07.316Z"
+  },
+  {
+    "type": "buy_shares",
+    "txid": "2ydtkGmvWQu29jYyPoczAqtNUXfq4gs4viHqjYPYYomM38eTTUSyzKYtGdJZGDkzjiRwY3GwmGZRqBdEs8ubPWAV",
+    "outcomeIndex": 0,
+    "amount": "10",
+    "minSharesOut": "0",
+    "timestamp": "2025-09-11T11:08:08.484Z"
+  },
+  {
+    "type": "create_pool",
+    "txid": "4Q8jjVMhqRXBo1fYhbJDHeG7VY8RN3aMACNMDBYpNvA6xoiGd4FJzRFVfvya2pFt12K6HoZXpidFfuzVYwD8EKed",
+    "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+    "predictionPool": "5T99Aoy7iG4baGZj5zcGQbrKsvQf3cCf7kp1jWSdhCaV",
+    "poolTokenAccount": "tRQrrbaZCizCYaDxRRcLdzQek5Sp47cz7fXD2p9PQna",
+    "userPosition": "GxpLPtMpckR5viL6UwtqeTRZbv7GgUvYZYsXshDoCWiU",
+    "outcomes": [
+      "100",
+      "100",
+      "100"
+    ],
+    "deadline": "1757594481",
+    "initialLiquidity": "1000000000",
+    "timestamp": "2025-09-11T12:11:36.519Z"
+  },
+  {
+    "type": "buy_shares",
+    "signature": "3rQjdaeLYtwYM2bGg1GBgaJ8EcTVSKmcjRwnJZif3ZSFtJX24FixvoTzBxDfJr3n9netqrwa3uNZ4mK1ovzDmbG",
+    "predictionPool": "5T99Aoy7iG4baGZj5zcGQbrKsvQf3cCf7kp1jWSdhCaV",
+    "outcomeIndex": 0,
+    "collateralAmount": 10,
+    "timestamp": "2025-09-11T12:13:20.692Z"
+  },
+  {
+    "type": "buy_shares",
+    "txid": "SrmcEQMuKKXwaLaGRyfvS2qjTCQKvgkJqvkMSR2MVWdHdC5X9mjtJB9Fa3X4hR9Z2j18HwD4ckVhEPezM6CWyiB",
+    "outcomeIndex": 0,
+    "amount": "10",
+    "minSharesOut": "0",
+    "timestamp": "2025-09-11T12:13:22.091Z"
+  },
+  {
+    "type": "initialize_global_fees",
+    "txid": "2tWsBAWurtMQyNoNYCW8Ltzym18QQsYfpUaiCf489Hf8JPNcFjBVZc9vAdMvhZq4YMKJdhQLZZqyMYaqzqFwWrTR",
+    "globalFeeConfig": "DgpEDF4RwGkh1egeotSEnDogatbQGrzmoQ6UHqTWoLJb",
+    "timestamp": "2025-09-13T17:56:27.348Z"
+  }
+]

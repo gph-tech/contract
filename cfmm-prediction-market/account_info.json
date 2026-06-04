@@ -1,0 +1,16 @@
+{
+  "programId": "2ns7SbToGcpiLi6iVLD4B4s94zQjhsr2SqmKdkcz8iNA",
+  "wallet": "5XUVufhnrWqH6W7Fr4hqsK3mT98J1Rgqc1P7CEqAvifs",
+  "tokenMint": "4u9y3xjjgVwQuTJefc3rUcmcGyUzuRA28aibeayf9dHc",
+  "userTokenAccount": "HsinD1gLxxEVJmpzcMQoEKuQJkvDnEh7p2R2vbgYsMfy",
+  "predictionPool": "5T99Aoy7iG4baGZj5zcGQbrKsvQf3cCf7kp1jWSdhCaV",
+  "poolTokenAccount": "tRQrrbaZCizCYaDxRRcLdzQek5Sp47cz7fXD2p9PQna",
+  "userPosition": "GxpLPtMpckR5viL6UwtqeTRZbv7GgUvYZYsXshDoCWiU",
+  "createTimestamp": "1757592681",
+  "outcomes": [
+    "100",
+    "100",
+    "100"
+  ],
+  "poolBump": 253
+}
